@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b132b;
+  color: white;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 100px;
+  margin: 10px auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #1c2541;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.detalle {
+  background-color: #1c2541;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.personaje-info img {
+  width: 100px;
+  border-radius: 10px;
+}
+
+.datos {
+  text-align: left;
+  max-width: 100px;
+}
+
+.planeta {
+  background-color: #1c2541;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.planeta-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.planeta-info img {
+  width: 10px;
+  border-radius: 10px;
+}
+
+.transformaciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.transformaciones .card {
+  width: 180px;
+}
+
+.volver {
+  color: #00b4d8;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 20px;
+}
